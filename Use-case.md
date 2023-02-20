@@ -1,4 +1,6 @@
 # Макет
+
+В хорошем качестве можно посмотреть тут: https://app.moqups.com/OgKBhVJGkjpLaHXrjGzQ49zIcyM6PrKo/view/page/a880590a1
 # Сценарии использования
 ## Вход в систему
 
