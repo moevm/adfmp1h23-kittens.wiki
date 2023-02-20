@@ -1,6 +1,6 @@
 # Макет
 
-[image](https://raw.githubusercontent.com/moevm/adfmp1h23-kittens/main/content/kitten-schema.jpeg)
+![image](https://raw.githubusercontent.com/moevm/adfmp1h23-kittens/main/content/kitten-schema.jpeg)
 
 В хорошем качестве можно посмотреть тут: https://app.moqups.com/OgKBhVJGkjpLaHXrjGzQ49zIcyM6PrKo/view/page/a880590a1
 # Сценарии использования
